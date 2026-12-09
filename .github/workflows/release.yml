@@ -16,7 +16,7 @@ jobs:
         goarch: [ amd64 ]
     runs-on: windows-2022
     steps:
-    - uses: actions/setup-go@v2
+    - uses: actions/setup-go@v7
       with:
         go-version: ${{ matrix.go }}
       id: go
